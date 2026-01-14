@@ -1,0 +1,1 @@
+C:\Users\Administrator\Desktop\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\3DMouseTest.csproj.AssemblyReference.cache
