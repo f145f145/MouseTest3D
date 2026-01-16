@@ -1,7 +1,12 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Administrator\\Desktop\\3D\u9F20\u6807\u6D4B\u8BD5\\3D\u9F20\u6807\u6D4B\u8BD5\\",
-  "Documents": [],
+  "WorkspaceRootPath": "E:\\Work\\Uper\\MouseTest3D\\3D\u9F20\u6807\u6D4B\u8BD5-WPF\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{69387236-F34A-42CB-A5F0-F189D9F36C50}|MouseTest3D\\MouseTest3D.csproj|e:\\work\\uper\\mousetest3d\\3d\u9F20\u6807\u6D4B\u8BD5-wpf\\mousetest3d\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69387236-F34A-42CB-A5F0-F189D9F36C50}|MouseTest3D\\MouseTest3D.csproj|solutionrelative:mousetest3d\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 1,
@@ -9,7 +14,7 @@
       "DocumentGroups": [
         {
           "DockedHeight": 511,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -26,6 +31,19 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "E:\\Work\\Uper\\MouseTest3D\\3D\u9F20\u6807\u6D4B\u8BD5-WPF\\MouseTest3D\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "MouseTest3D\\MainViewModel.cs",
+              "ToolTip": "E:\\Work\\Uper\\MouseTest3D\\3D\u9F20\u6807\u6D4B\u8BD5-WPF\\MouseTest3D\\MainViewModel.cs",
+              "RelativeToolTip": "MouseTest3D\\MainViewModel.cs",
+              "ViewState": "AQIAABkAAAAAAAAAAAAAwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T00:43:29.154Z",
+              "EditorCaption": ""
             }
           ]
         },

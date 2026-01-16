@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Administrator\\Desktop\\3D鼠标测试\\3D鼠标测试\\MouseTest3D\\MouseTest3D.csproj": {}
+    "E:\\Work\\Uper\\MouseTest3D\\3D鼠标测试-WPF\\MouseTest3D\\MouseTest3D.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Administrator\\Desktop\\3D鼠标测试\\3D鼠标测试\\MouseTest3D\\MouseTest3D.csproj": {
+    "E:\\Work\\Uper\\MouseTest3D\\3D鼠标测试-WPF\\MouseTest3D\\MouseTest3D.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Administrator\\Desktop\\3D鼠标测试\\3D鼠标测试\\MouseTest3D\\MouseTest3D.csproj",
+        "projectUniqueName": "E:\\Work\\Uper\\MouseTest3D\\3D鼠标测试-WPF\\MouseTest3D\\MouseTest3D.csproj",
         "projectName": "MouseTest3D",
-        "projectPath": "C:\\Users\\Administrator\\Desktop\\3D鼠标测试\\3D鼠标测试\\MouseTest3D\\MouseTest3D.csproj",
+        "projectPath": "E:\\Work\\Uper\\MouseTest3D\\3D鼠标测试-WPF\\MouseTest3D\\MouseTest3D.csproj",
         "packagesPath": "C:\\Users\\Administrator\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Administrator\\Desktop\\3D鼠标测试\\3D鼠标测试\\MouseTest3D\\obj\\",
+        "outputPath": "E:\\Work\\Uper\\MouseTest3D\\3D鼠标测试-WPF\\MouseTest3D\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

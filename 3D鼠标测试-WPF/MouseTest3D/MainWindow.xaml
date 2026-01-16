@@ -66,6 +66,9 @@
                 <Label Content="{Binding DataRX,Mode=OneWay,StringFormat={}{0:0.000}}" Grid.Row="3" Grid.Column="3" FontSize="16" Margin="2" HorizontalAlignment="Center" VerticalAlignment="Center" HorizontalContentAlignment="Center" VerticalContentAlignment="Center" Background="Blue" Foreground="White"  Width="80" Height="30"/>
                 <Label Content="{Binding DataRY,Mode=OneWay,StringFormat={}{0:0.000}}" Grid.Row="3" Grid.Column="5" FontSize="16" Margin="2" HorizontalAlignment="Center" VerticalAlignment="Center" HorizontalContentAlignment="Center" VerticalContentAlignment="Center" Background="Blue" Foreground="White"  Width="80" Height="30"/>
                 <Label Content="{Binding DataRZ,Mode=OneWay,StringFormat={}{0:0.000}}" Grid.Row="3" Grid.Column="7" FontSize="16" Margin="2" HorizontalAlignment="Center" VerticalAlignment="Center" HorizontalContentAlignment="Center" VerticalContentAlignment="Center" Background="Blue" Foreground="White"  Width="80" Height="30"/>
+
+                <Ellipse Visibility="{Binding Button1,Converter={StaticResource Boolean2VisibilityConverter}}" Grid.Row="1" Grid.Column="8" Stroke=" Black" Fill="OrangeRed" StrokeThickness="1"  HorizontalAlignment="Center" VerticalAlignment="Center" Width="20" Height="20" />
+                <Ellipse Visibility="{Binding Button2,Converter={StaticResource Boolean2VisibilityConverter}}" Grid.Row="2" Grid.Column="8" Stroke="Black" Fill="Green" StrokeThickness="1"  HorizontalAlignment="Center" VerticalAlignment="Center" Width="20" Height="20" />
             </Grid>
         </Border>
 
@@ -117,7 +120,7 @@
                     <ColumnDefinition Width="auto"/>
                     <ColumnDefinition Width="*"/>
                 </Grid.ColumnDefinitions>
-                
+
                 <!--<Grid Grid.Row="0" Grid.Column="0">
                     <Grid.RowDefinitions>
                         <RowDefinition Height="*"/>

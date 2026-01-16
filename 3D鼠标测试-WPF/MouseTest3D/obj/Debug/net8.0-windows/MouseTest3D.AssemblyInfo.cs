@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MouseTest3D")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fdfe1c6c1030a82637251add2ac770f8556443eb")]
 [assembly: System.Reflection.AssemblyProductAttribute("MouseTest3D")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MouseTest3D")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
